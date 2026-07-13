@@ -1,0 +1,727 @@
+/* ==========================
+   Google Font
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   Reset
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b,#312e81);
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* ==========================
+   Scroll Bar
+========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111827;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#8b5cf6;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#a855f7;
+}
+
+/* ==========================
+   Navigation
+========================== */
+
+header{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.navbar{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#c084fc;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin-left:30px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    transition:.3s;
+    position:relative;
+}
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0%;
+    height:2px;
+    background:#c084fc;
+    transition:.3s;
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+.menu-btn{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* ==========================
+   Hero Section
+========================== */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 10%;
+    gap:50px;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero-content h3{
+    color:#c084fc;
+    font-size:24px;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin:15px 0;
+}
+
+.hero-content h2{
+    font-size:30px;
+    color:#ddd;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    line-height:1.8;
+    color:#d1d5db;
+    max-width:550px;
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.buttons{
+    margin-top:35px;
+}
+
+.btn,
+.btn-outline{
+    display:inline-block;
+    padding:14px 32px;
+    border-radius:40px;
+    text-decoration:none;
+    transition:.4s;
+    margin-right:15px;
+    font-weight:600;
+}
+
+.btn{
+    background:#8b5cf6;
+    color:white;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 25px #8b5cf6;
+}
+
+.btn-outline{
+    border:2px solid #8b5cf6;
+    color:white;
+}
+
+.btn-outline:hover{
+    background:#8b5cf6;
+}
+
+/* ==========================
+   Hero Image
+========================== */
+
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.hero-image img{
+    width:370px;
+    height:370px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid #8b5cf6;
+    box-shadow:0 0 35px rgba(139,92,246,.7);
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-18px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+/* ==========================
+   Section Common
+========================== */
+
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:42px;
+    color:#ffffff;
+    margin-bottom:10px;
+}
+
+.section-title span{
+    display:inline-block;
+    width:90px;
+    height:4px;
+    background:#8b5cf6;
+    border-radius:10px;
+}
+
+/* ==========================
+   About Section
+========================== */
+
+.about-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.about-card{
+    width:100%;
+    max-width:900px;
+    padding:40px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.1);
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.about-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 30px rgba(139,92,246,.5);
+}
+
+.about-card p{
+    font-size:17px;
+    line-height:1.9;
+    color:#e5e7eb;
+    text-align:justify;
+}
+
+.about-card strong{
+    color:#c084fc;
+}
+
+/* ==========================
+   SWOT Section
+========================== */
+
+.swot-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.swot-card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:20px;
+    padding:30px;
+    transition:.4s;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.swot-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(139,92,246,.6);
+}
+
+.swot-card h3{
+    color:#c084fc;
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.swot-card ul{
+    padding-left:20px;
+}
+
+.swot-card ul li{
+    margin-bottom:12px;
+    line-height:1.7;
+    color:#f3f4f6;
+}
+
+/* ==========================
+   Contact Section
+========================== */
+
+.contact-container{
+    display:flex;
+    justify-content:center;
+}
+
+.contact-card{
+    width:100%;
+    max-width:850px;
+    padding:40px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,.1);
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.contact-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 30px rgba(139,92,246,.5);
+}
+
+.contact-card h3{
+    font-size:30px;
+    color:#c084fc;
+    margin-bottom:15px;
+}
+
+.contact-card p{
+    color:#e5e7eb;
+    line-height:1.8;
+    margin-bottom:12px;
+}
+
+.contact-info{
+    margin-top:25px;
+}
+
+.contact-info p{
+    font-size:17px;
+}
+
+.contact-info strong{
+    color:#ffffff;
+}
+/* ==========================
+   Section Common
+========================== */
+
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:42px;
+    color:#ffffff;
+    margin-bottom:10px;
+}
+
+.section-title span{
+    display:inline-block;
+    width:90px;
+    height:4px;
+    background:#8b5cf6;
+    border-radius:10px;
+}
+
+/* ==========================
+   About Section
+========================== */
+
+.about-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.about-card{
+    width:100%;
+    max-width:900px;
+    padding:40px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.1);
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.about-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 30px rgba(139,92,246,.5);
+}
+
+.about-card p{
+    font-size:17px;
+    line-height:1.9;
+    color:#e5e7eb;
+    text-align:justify;
+}
+
+.about-card strong{
+    color:#c084fc;
+}
+
+/* ==========================
+   SWOT Section
+========================== */
+
+.swot-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.swot-card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:20px;
+    padding:30px;
+    transition:.4s;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.swot-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(139,92,246,.6);
+}
+
+.swot-card h3{
+    color:#c084fc;
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.swot-card ul{
+    padding-left:20px;
+}
+
+.swot-card ul li{
+    margin-bottom:12px;
+    line-height:1.7;
+    color:#f3f4f6;
+}
+
+/* ==========================
+   Contact Section
+========================== */
+
+.contact-container{
+    display:flex;
+    justify-content:center;
+}
+
+.contact-card{
+    width:100%;
+    max-width:850px;
+    padding:40px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,.1);
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.contact-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 30px rgba(139,92,246,.5);
+}
+
+.contact-card h3{
+    font-size:30px;
+    color:#c084fc;
+    margin-bottom:15px;
+}
+
+.contact-card p{
+    color:#e5e7eb;
+    line-height:1.8;
+    margin-bottom:12px;
+}
+
+.contact-info{
+    margin-top:25px;
+}
+
+.contact-info p{
+    font-size:17px;
+}
+
+.contact-info strong{
+    color:#ffffff;
+}
+/* ==========================
+   Footer
+========================== */
+
+.footer{
+    background:rgba(0,0,0,0.35);
+    backdrop-filter:blur(10px);
+    text-align:center;
+    padding:40px 20px;
+    margin-top:80px;
+    border-top:1px solid rgba(255,255,255,0.1);
+}
+
+.footer-content h2{
+    font-size:30px;
+    color:#c084fc;
+    margin-bottom:10px;
+}
+
+.footer-content p{
+    color:#d1d5db;
+    margin:10px 0;
+}
+
+.footer-links{
+    margin:25px 0;
+}
+
+.footer-links a{
+    color:#ffffff;
+    text-decoration:none;
+    margin:0 15px;
+    transition:0.3s;
+    font-weight:500;
+}
+
+.footer-links a:hover{
+    color:#c084fc;
+}
+
+.copyright{
+    margin-top:20px;
+    font-size:14px;
+    color:#9ca3af;
+}
+
+/* ==========================
+   Scroll To Top Button
+========================== */
+
+#topBtn{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:#8b5cf6;
+    color:white;
+    font-size:22px;
+    cursor:pointer;
+    display:none;
+    transition:0.3s;
+    box-shadow:0 0 20px rgba(139,92,246,.5);
+}
+
+#topBtn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 30px rgba(139,92,246,.8);
+}
+
+/* ==========================
+   Animation
+========================== */
+
+.hero-content,
+.about-card,
+.swot-card,
+.contact-card{
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ==========================
+   Responsive Design
+========================== */
+
+@media(max-width:992px){
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+        padding-top:140px;
+    }
+
+    .hero-content p{
+        max-width:100%;
+    }
+
+    .hero-content h1{
+        font-size:45px;
+    }
+
+    .hero-content h2{
+        font-size:24px;
+    }
+
+    .hero-image img{
+        width:280px;
+        height:280px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .nav-links li{
+        margin:10px;
+    }
+
+    section{
+        padding:80px 8%;
+    }
+
+    .section-title h2{
+        font-size:34px;
+    }
+
+    .about-card,
+    .contact-card,
+    .swot-card{
+        padding:25px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .hero-content h1{
+        font-size:34px;
+    }
+
+    .hero-content h2{
+        font-size:20px;
+    }
+
+    .hero-content h3{
+        font-size:18px;
+    }
+
+    .hero-image img{
+        width:220px;
+        height:220px;
+    }
+
+    .btn,
+    .btn-outline{
+        display:block;
+        margin:12px auto;
+        width:200px;
+        text-align:center;
+    }
+
+    .footer-links a{
+        display:block;
+        margin:10px 0;
+    }
+
+}
